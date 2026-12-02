@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>GERMAX | Administradora de Seguros</title>
+  <meta name="description" content="GERMAX Administradora de Seguros. Proteção para você, sua família, seu patrimônio e sua empresa.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="snow-container" aria-hidden="true">
+    <span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span>
+    <span>❆</span><span>❄</span><span>❅</span><span>❆</span><span>❄</span>
+    <span>❅</span><span>❆</span><span>❄</span><span>❅</span><span>❆</span>
+    <span>❄</span><span>❅</span><span>❆</span><span>❄</span><span>❅</span>
+  </div>
+
+  <div class="christmas-bar">🎄 ✨ Que seu Natal seja repleto de paz, amor e proteção! 🦌 🎅</div>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="#inicio" class="logo">
+        <img src="logonova2.png" alt="GERMAX Administradora de Seguros">
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#seguros">Seguros</a>
+        <a href="#contato">Contato</a>
+        <a href="#cotacao" class="nav-cta">Solicitar cotação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="carousel">
+
+        <article class="slide active" style="--bg:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">GERMAX ADMINISTRADORA DE SEGUROS</span>
+            <h1>Proteção para o que realmente importa.</h1>
+            <p>Mais tranquilidade para você, sua família e seu patrimônio.</p>
+            <a href="#seguros" class="gold-button">Conheça nossos seguros</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--bg:url('https://images.unsplash.com/photo-1600585154340-be6161a56c0a?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">CONFIANÇA E SEGURANÇA</span>
+            <h1>Suas conquistas merecem cuidado.</h1>
+            <p>Encontre soluções de proteção para diferentes momentos da vida.</p>
+            <a href="#cotacao" class="gold-button">Solicite uma cotação</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--bg:url('https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">NATAL ESPECIAL GERMAX</span>
+            <h1>Neste Natal, celebre o que realmente importa.</h1>
+            <p>Que não faltem união, esperança e proteção para sua família.</p>
+            <a href="#contato" class="gold-button">Fale conosco</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--bg:url('https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">MAGIA DO NATAL</span>
+            <h1>Um Natal cheio de luz e momentos especiais.</h1>
+            <p>A GERMAX deseja muita alegria e tranquilidade para você.</p>
+            <a href="#cotacao" class="gold-button">Conheça nossas soluções</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--bg:url('https://images.unsplash.com/photo-1513297887119-d46091b24bfa?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">PROTEÇÃO EM TODOS OS MOMENTOS</span>
+            <h1>Cuide hoje das suas melhores conquistas.</h1>
+            <p>Conte com a GERMAX para encontrar soluções de proteção.</p>
+            <a href="#seguros" class="gold-button">Veja nossos seguros</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--bg:url('https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=1800&q=85')">
+          <div class="overlay"></div>
+          <div class="container hero-content">
+            <span class="eyebrow">FELIZ NATAL E BOAS FESTAS</span>
+            <h1>Que a proteção esteja presente em cada novo caminho.</h1>
+            <p>Boas festas! São os votos da equipe GERMAX.</p>
+            <a href="#contato" class="gold-button">Entre em contato</a>
+          </div>
+        </article>
+
+        <button class="arrow prev" id="prevSlide" type="button" aria-label="Slide anterior">‹</button>
+        <button class="arrow next" id="nextSlide" type="button" aria-label="Próximo slide">›</button>
+        <div class="dots" id="dots" aria-label="Escolher slide"></div>
+      </div>
+
+      <span class="floating-star star-one">✦</span>
+      <span class="floating-star star-two">✧</span>
+      <div class="hero-christmas" aria-hidden="true"><span>🎄</span><span>🦌</span><span>🎁</span></div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Ambiente profissional">
+          <div class="photo-label">GERMAX • Confiança e proteção</div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">QUEM SOMOS</span>
+          <h2>Protegendo conquistas e construindo tranquilidade.</h2>
+          <div class="gold-line"></div>
+          <p>A GERMAX Administradora de Seguros busca aproximar pessoas e empresas de soluções de proteção adequadas às suas necessidades.</p>
+          <p>Nosso compromisso é oferecer atendimento atencioso, orientação e cuidado em cada etapa da escolha do seguro.</p>
+          <a href="#contato" class="outline-button">Entre em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section insurance-section" id="seguros">
+      <div class="container">
+        <div class="section-title">
+          <span class="section-label">NOSSAS SOLUÇÕES</span>
+          <h2>Proteção para cada conquista</h2>
+          <div class="gold-line center"></div>
+          <p>Conheça as modalidades de seguros da GERMAX.</p>
+        </div>
+
+        <div class="insurance-grid">
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=85" alt="Seguro automóvel" loading="lazy">
+            <div class="card-body"><span>01</span><h3>Seguro Automóvel</h3><p>Proteção para seu veículo e tranquilidade para seguir seu caminho.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=85" alt="Seguro motocicleta" loading="lazy">
+            <div class="card-body"><span>02</span><h3>Seguro Motocicleta</h3><p>Mais tranquilidade para proteger sua motocicleta.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Seguro de vida" loading="lazy">
+            <div class="card-body"><span>03</span><h3>Seguro de Vida</h3><p>Cuidado e proteção para você e para quem você ama.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Casa moderna - Seguro Residencial" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=85';">
+            <div class="card-body"><span>04</span><h3>Seguro Residencial</h3><p>Cuide do seu lar e de tudo que você conquistou.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85" alt="Seguro empresarial" loading="lazy">
+            <div class="card-body"><span>05</span><h3>Seguro Empresarial</h3><p>Proteção para seu negócio e seus investimentos.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=85" alt="Seguro saúde" loading="lazy">
+            <div class="card-body"><span>06</span><h3>Seguro Saúde</h3><p>Conheça opções de proteção e cuidado com a saúde.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=85" alt="Seguro rural e agronegócio" loading="lazy">
+            <div class="card-body"><span>07</span><h3>Seguro Rural e Agronegócio</h3><p>Soluções para proteger atividades e investimentos rurais.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+
+          <article class="insurance-card">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=85" alt="Outros seguros" loading="lazy">
+            <div class="card-body"><span>08</span><h3>Outros Seguros</h3><p>Consulte outras opções de proteção para suas necessidades.</p><a href="#cotacao">Solicitar informação →</a></div>
+          </article>
+        </div>
+
+        <!-- MASCOTE OFICIAL GERMAX -->
+        <div class="mascote-area">
+          <div class="mascote-image-wrap">
+            <img src="mascote-germax.png.png" alt="Mascote oficial da GERMAX" class="mascote-germax">
+          </div>
+          <div class="mascote-message">
+            <span class="section-label">NOSSO COMPROMISSO</span>
+            <h2>Conte com a GERMAX!</h2>
+            <p>Estamos sempre ao seu lado para proteger o que realmente importa.</p>
+            <strong>Proteção, confiança e segurança em cada conquista!</strong>
+            <a href="#cotacao" class="gold-button">Solicite sua cotação →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="christmas-section">
+      <div class="christmas-decoration">🎄 ✨ 🎅 🦌 🎁</div>
+      <div class="container christmas-inner">
+        <span class="section-label">MENSAGEM ESPECIAL</span>
+        <h2>Neste Natal, celebre o que realmente importa.</h2>
+        <div class="gold-line center"></div>
+        <p>Que esta época seja repleta de união, alegria e momentos especiais. A GERMAX deseja a você e sua família um Natal cheio de paz e esperança!</p>
+        <span class="signature">Com carinho, equipe GERMAX.</span>
+      </div>
+      <div class="christmas-decoration">❄️ 🎄 🎁 ❄️</div>
+    </section>
+
+    <section class="section quote-section" id="cotacao">
+      <div class="container quote-grid">
+        <div>
+          <span class="section-label">FALE COM A GERMAX</span>
+          <h2>Vamos encontrar a proteção ideal para você?</h2>
+          <div class="gold-line"></div>
+          <p>Entre em contato conosco e conheça as possibilidades de proteção para suas necessidades.</p>
+          <p class="quote-highlight">✦ Atendimento atencioso</p>
+          <p class="quote-highlight">✦ Diversas modalidades de seguros</p>
+          <p class="quote-highlight">✦ Orientação para sua escolha</p>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <h3>Solicite sua cotação</h3>
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite seu nome" required>
+          <label for="telefone">Telefone</label>
+          <input id="telefone" name="telefone" type="tel" placeholder="Seu telefone" required>
+          <label for="seguro">Tipo de seguro</label>
+          <select id="seguro" name="seguro" required>
+            <option value="">Selecione</option>
+            <option>Seguro Automóvel</option>
+            <option>Seguro Motocicleta</option>
+            <option>Seguro de Vida</option>
+            <option>Seguro Residencial</option>
+            <option>Seguro Empresarial</option>
+            <option>Seguro Saúde</option>
+            <option>Seguro Rural e Agronegócio</option>
+            <option>Outros Seguros</option>
+          </select>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea>
+          <button class="gold-button" type="submit">Enviar pelo WhatsApp</button>
+          <small>Você continuará o atendimento pelo WhatsApp.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="footer-christmas">🎄 ✨ Boas festas! ✨ 🎄</div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="logonova2.png" alt="GERMAX">
+        <p>Proteção, confiança e tranquilidade para o que realmente importa.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Institucional</h3>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#seguros">Nossos seguros</a>
+        <a href="#cotacao">Solicitar cotação</a>
+      </div>
+      <div class="footer-column">
+        <h3>Contato</h3>
+        <p><strong>WhatsApp:</strong> (66) 98426-1760</p>
+        <p><strong>E-mail:</strong> germaxcorretora@outlook.com</p>
+        <p><strong>Instagram:</strong> @germaxcorretora</p>
+      </div>
+      <div class="footer-column">
+        <h3>Localização</h3>
+        <p>Avenida Canaã, Centro, Confresa-MT.</p>
+        <p>Prédio do Santander, 1º piso.</p>
+        <p><strong>Responsável:</strong> Gercimar Alves da Cruz.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Cana%C3%A3+Centro+Confresa+MT" target="_blank" rel="noopener">Ver localização →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> GERMAX Administradora de Seguros. Todos os direitos reservados.</p>
+      <p>Um Natal de paz e proteção! ✦</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5566984261760" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
